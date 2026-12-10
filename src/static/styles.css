@@ -142,3 +142,12 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants ul {
+  margin: 5px 0 0 20px;
+  padding: 0;
+}
+
+.participants li {
+  color: #333;
+}
